@@ -540,6 +540,30 @@ footer {
     outline-offset: 2px;
 }
 
+/* Adaptive Label Utilities */
+.brand-short,
+.link-short {
+    display: none !important;
+}
+
+.brand-full,
+.link-full {
+    display: inline !important;
+}
+
+/* Mobile & Small Screen Adaptations (< 580px) */
+@media (max-width: 580px) {
+    .brand-full,
+    .link-full {
+        display: none !important;
+    }
+
+    .brand-short,
+    .link-short {
+        display: inline !important;
+    }
+}
+
 /* Tablets & small laptops */
 @media (max-width: 768px) {
     .hero {
@@ -647,16 +671,16 @@ footer {
     }
 
     .nav-links {
-        gap: 0.35rem;
+        gap: 0.4rem;
     }
 
     .nav-link {
-        font-size: 0.8rem;
-        padding: 0.25rem 0.5rem;
+        font-size: 0.82rem;
+        padding: 0.3rem 0.55rem;
     }
 
     .nav-btn {
-        font-size: 0.78rem;
+        font-size: 0.8rem;
         padding: 0.3rem 0.65rem;
     }
 
